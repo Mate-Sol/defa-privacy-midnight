@@ -1,7 +1,5 @@
 name: pr-check3
-on:
-  pull_request:
-    branches: ["beta"]
+on: [pull_request, push]
 permissions:
   contents: read
   id-token: write
