@@ -1,7 +1,7 @@
 name: ci-check
 on:
   pull_request:
-    branches: ["main"]
+    branches: ["beta"]
 permissions:
   contents: read
   id-token: write
